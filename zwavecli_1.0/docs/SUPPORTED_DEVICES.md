@@ -17,6 +17,7 @@ before devices can be included.
 | Manufacturer | Model | Device Type |
 |---|---|---|
 | Minoston | MP31Z | On/Off Power Switch |
+| UltraPro (Jasco) | ZWN4017 | On/Off Wall Switch |
 
 ### Minoston MP31Z
 
@@ -42,3 +43,22 @@ Other standards-compliant Z-Wave devices may work
 but have not yet been verified.
 
 This list contains only tested hardware.
+
+## UltraPro ZWN4017
+
+- Manufacturer: Jasco / UltraPro
+- Manufacturer ID: 0x0063
+- Product Type: 0x4952
+- Product ID: 0x3534
+- Listening: Yes
+- Routing: Yes
+
+Verified operations:
+
+- Inclusion: PASS
+- Device information: PASS
+- ON: PASS
+- ON status verification: PASS
+- OFF: PASS
+- OFF status verification: PASS
+- Exclusion: Not yet tested
