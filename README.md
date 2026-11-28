@@ -1,3 +1,5 @@
+<img src="logo.png" alt="ZWaveCLI Logo" width="300" />
+
 # Z-Wave CLI (zwavecli)
 
 **Linux | Perl and C++ | Standalone Z-Wave control**
