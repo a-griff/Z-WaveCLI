@@ -2,57 +2,68 @@
 
 # Z-Wave CLI (zwavecli)
 
-**Linux | Perl and C++ | Standalone Z-Wave control**
-
-**Current release: 1.0**
-
-- [Build, installation and removal instructions](zwavecli_1.0/docs/INSTRUCTIONS.md)
-- [Command reference](zwavecli_1.0/docs/COMMANDS.md)
-- [Tested hardware](zwavecli_1.0/docs/SUPPORTED_DEVICES.md)
-- [Version 1.0 source directory](zwavecli_1.0/)
+**Linux | Perl and C++ | Standalone Z-Wave Control**
 
 ## Overview
 
-Z-Wave CLI is a lightweight, standalone command-line utility for controlling and managing Z-Wave devices through a USB Z-Wave controller on Linux.
+ZWaveCLI is a lightweight, standalone command-line
+utility for controlling and managing Z-Wave devices
+through USB Z-Wave controllers on Linux.
 
-The project is designed for system administrators, developers, home automation enthusiasts and anyone who wants direct command-line access to Z-Wave devices without installing an entire home automation platform or running a permanent background daemon.
-
-It uses a Perl command-line frontend, a custom C++ shared library and a modified version of OpenZWave.
+Designed for system administrators, developers,
+home automation enthusiasts and shell scripting,
+ZWaveCLI provides direct access to Z-Wave networks
+without requiring an entire home automation platform.
 
 ## Features
 
-- Standalone command-line operation without a background daemon.
-- Device inclusion and normal exclusion.
-- Removal of failed, broken or unreachable devices.
-- Protection against accidental removal of the controller itself.
-- Enumeration of registered Z-Wave nodes.
-- Device identification and command-class information.
-- Binary switch ON/OFF control with status verification.
-- Live device status queries.
-- Automatic legacy 8-bit node addressing on supported bridge controllers.
-- Independent network membership verification after inclusion and exclusion.
-- Configurable serial device and command-line override.
-- Standardized error messages and exit codes for shell scripting.
-- No requirement for Python, Docker, Home Assistant or a cloud account.
+- Standalone command-line operation.
+- Z-Wave network and device management.
+- Device inclusion and exclusion.
+- Failed-device removal.
+- Device identification and enumeration.
+- Device control and status verification.
+- Support for multiple USB controllers.
+- Configurable controller selection.
+- Shell scripting and automation support.
+- Standardized exit codes and error reporting.
+- Lightweight resource usage.
+- Portable, self-contained installation.
+- Architecture-independent source distribution.
+- User-selectable installation directory.
+- No required system-wide installation.
+- No permanent background daemon.
+- No cloud account required.
+- No Home Assistant, Docker or Python required.
 
-## Compatibility and portability
+## Documentation
 
-Version 1.0 supports tested Zooz and SONOFF 800-series USB controllers and binary ON/OFF switches, including the Minoston MP31Z and UltraPro ZWN4017. See the tested hardware list above for details.
+Each release is self-contained and includes its own
+documentation in its docs directory.
 
-The application is designed to build and run entirely within a user-selected directory, without a system-wide installation, root privileges, a GUI, or a permanent service. The original development installation has been hardware-tested on Raspberry Pi 2 (32-bit ARM); both native shared libraries have also compiled successfully on Slackware x86-64. Full portable runtime testing on Slackware and other platforms remains pending.
+Refer to the documentation included with your
+selected release:
 
-## Project status
+| Document | Description |
+|---|---|
+| INSTRUCTIONS.md | Requirements, compilation, installation, configuration and removal |
+| COMMANDS.md | Available commands, syntax, examples and exit codes |
+| SUPPORTED_DEVICES.md | Tested controllers, devices and hardware compatibility |
 
-Version 1.0 is the first usable release. Current device control targets binary switches. Secure S2 inclusion, Z-Wave Long Range and additional device classes are not supported or validated. Controller queries and RF region management are planned, not available in this release.
+## Architecture
 
-Each version is distributed in its own directory with its source, build tools and documentation.
+ZWaveCLI uses a Perl command-line frontend, a custom
+C++ shared library and a modified OpenZWave library.
 
-## License
-
-The license for the original Z-Wave CLI code has not yet been selected. OpenZWave and other third-party components remain subject to their respective licenses. Their license notices and applicable source distribution requirements must be preserved.
+The project emphasizes portability, simplicity,
+minimal resource consumption and independence
+from distribution-specific installation methods.
 
 ## Acknowledgments
 
-This project builds upon the work of the [OpenZWave project](https://github.com/OpenZWave/open-zwave) and uses [FFI::Platypus](https://metacpan.org/pod/FFI::Platypus) to interface Perl with the native C++ bridge.
+ZWaveCLI builds upon the work of the
+[OpenZWave project](https://github.com/OpenZWave/open-zwave)
+and [FFI::Platypus](https://metacpan.org/pod/FFI::Platypus).
 
-Z-Wave CLI is an independent project and is not affiliated with or endorsed by the Z-Wave Alliance, Zooz, SONOFF, Minoston, Jasco or UltraPro.
+ZWaveCLI is an independent project and is not
+affiliated with or endorsed by the Z-Wave Alliance.
