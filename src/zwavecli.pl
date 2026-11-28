@@ -2,7 +2,7 @@
 #
 # PROJECT:     Z-Wave CLI
 # PROGRAM:     zwavecli
-# VERSION:     0.3
+# VERSION:     1.0
 #
 # DESCRIPTION:
 #   Standalone command-line interface for controlling and
@@ -39,7 +39,7 @@ use Getopt::Long qw(GetOptions);
 
 $| = 1;
 
-my $VERSION = '0.3';
+my $VERSION = '1.0';
 
 sub fail {
     my ($code, $message) = @_;
