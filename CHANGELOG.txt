@@ -1,0 +1,99 @@
+ZWaveCLI - Release History
+=========================
+
+Version 1.1
+-----------
+
+NEW FEATURES
+
+- Controller query command.
+- Controller manufacturer and product identification.
+- Firmware and protocol version discovery.
+- Serial API version discovery.
+- Controller capabilities and network membership reporting.
+- Direct Serial API communication.
+- RF region discovery, listing and configuration.
+- RF region readback verification and restart notification.
+- Device query with identification, capabilities and live status.
+- Persistent human-readable device aliases.
+- Interchangeable numeric and alias-based device addressing.
+- Alias assignment, listing and removal.
+- Case-insensitive alias matching.
+- Network-specific aliases associated with controller Home IDs.
+- Duplicate alias detection.
+- Automatic alias cleanup following detected membership changes.
+- Alias display in controller and device queries.
+
+IMPROVEMENTS
+
+- Preserved existing numeric command syntax.
+- Preserved machine-readable list and status output.
+- Preserved ON/OFF verification behavior.
+- Added alias database locking and atomic file updates.
+- Maintained portable, self-contained installation.
+- Updated command-line help.
+- Updated installation and command documentation.
+- No new external software dependencies.
+
+TESTING
+
+- Native ARM compilation on Raspberry Pi 2: PASS.
+- Zooz ZST39 controller compatibility: PASS.
+- SONOFF Dongle-PZG23 controller compatibility: PASS.
+- Controller and device queries: PASS.
+- RF region discovery: PASS.
+- Same-region verification: PASS.
+- Invalid RF region rejection: PASS.
+- Numeric and alias-based switch control: PASS.
+- Live switch status verification: PASS.
+- Persistent alias storage: PASS.
+- Independent controller alias isolation: PASS.
+- Automatic alias cleanup simulation: PASS.
+
+KNOWN LIMITATIONS
+
+- Actual RF region changes remain untested.
+- Physical exclusion with alias cleanup remains untested.
+- External membership changes may leave stale aliases.
+- Secure S2 inclusion is not currently supported.
+- Long Range device inclusion remains untested.
+- Full version 1.1 testing on Slackware remains pending.
+- An intermittent OpenZWave shutdown warning was observed
+  without an associated operation failure.
+
+
+Version 1.0
+-----------
+
+INITIAL PUBLIC RELEASE
+
+- Standalone Linux command-line Z-Wave application.
+- Perl frontend using FFI::Platypus.
+- Native C++ bridge using patched OpenZWave 1.6.
+- Controller and device enumeration.
+- Device inclusion and exclusion.
+- Failed-node removal.
+- Device identification and capability reporting.
+- Binary switch ON/OFF control.
+- Verified live switch status.
+- Independent network membership verification.
+- Support for multiple USB controllers.
+- Bridge-controller compatibility modifications.
+- Legacy 8-bit node addressing support.
+- Portable, self-contained build and installation.
+- Native shared library compilation.
+- No root or system-wide installation required.
+- No background daemon or graphical interface required.
+
+TESTED HARDWARE
+
+- Zooz ZST39 800-series USB controller.
+- SONOFF Dongle-PZG23 800-series USB controller.
+- Minoston MP31Z plug-in switch.
+- UltraPro ZWN4017 wall switch.
+
+BUILD TESTING
+
+- Raspberry Pi 2 ARM: hardware-tested.
+- Slackware x86-64: native library compilation verified.
+

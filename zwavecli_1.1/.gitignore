@@ -1,0 +1,18 @@
+# Local build and installation outputs
+/.build/
+/lib/
+/zwavecli
+/zwavecli.conf
+/config/openzwave/
+/runtime/
+# Runtime files (including legacy layouts)
+ozwcache_*.xml
+zwcfg_*.xml
+zwscene.xml
+OZW_Log*
+*.o
+*.so
+*.so.*
+/aliases.conf
+/aliases.lock
+/aliases.conf.tmp.*
